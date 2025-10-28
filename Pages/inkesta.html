@@ -1,0 +1,58 @@
+<!DOCTYPE html> <!-- Dokumentu mota adierazten du (HTML5) -->
+<html lang="eu"> <!-- Orriaren hizkuntza: euskara -->
+  <head>
+    <meta charset="utf-8"> <!-- Karaktere-kodeketa: UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Pantaila tamaina egokitzen du (erantzunkorra) -->
+    <meta name="description" content="Hector Lavoeren musikari, ondareari eta inpaktuari buruzko inkesta interaktiboa entzuleen artean."> <!-- Orriaren deskribapena -->
+    <title>Inkesta | Héctor Lavoe</title> <!-- Orriaren izenburua nabigatzailean -->
+    <link rel="stylesheet" href="../CSS/styles.css"> <!-- Kanpoko CSS fitxategia lotzen du -->
+  </head>
+
+
+  <body> <!-- Gorputza: orriaren edukia hemen dago -->
+    <header> <!-- Goiburua: izenburua eta nabigazioa -->
+      <h1>Inkesta</h1> <!-- Orriaren izenburua -->
+      <nav> <!-- Nabigazio-menua -->
+        <ul> <!-- Zerrenda (menuaren elementuak) -->
+          <li><a href="../index.html">Hasiera</a></li> <!-- Hasierako orrira esteka -->
+          <li><a href="../Pages/biografia.html">Biografia</a></li> <!-- Biografiara esteka -->
+          <li><a href="../Pages/diskografia.html" >Diskografia</a></li> <!-- Diskografiara esteka -->
+          <li><a href="../Pages/ondarea.html">Ondarea</a></li> <!-- Ondarearen orrira esteka -->
+          <li><a href="../Pages/kontaktua.html">Kontaktua</a></li>
+          <li><a href="../Pages/inkesta.html" class="active">Inkesta</a></li> <!-- Kontakturako esteka (aktiboa) -->
+        </ul>
+      </nav>
+    </header>
+
+
+    <main> <!-- Eduki nagusia -->
+      <section class="inkesta"> <!-- Inkestaren atala -->
+        <form action="eskerrik_asko.html" method="get"> <!-- Inkesta bidaltzeko formularioa -->
+          <label for="adina">Adina:</label> <!-- Adinaren etiketa -->
+          <select id="adina" name="adina"> <!-- Adinaren aukerak -->
+            <option value="25gutxiago">25 baino txikiago</option>
+            <option value="25-40">25 - 40</option>
+            <option value="41-60">41 - 60</option>
+            <option value="+60">60 baino gehiago</option>
+          </select>
+         <!-- type: elementuraren ezaugarriak adierazten du -->
+         <!-- id: datu-eremua identifikatzeko -->
+         <!-- checkbox: egiaztapen-laukia da -->
+         <div class="checkbox-container">
+           <input type="checkbox" id="gomendatu" name="gomendatu">
+           <label for="gomendatu">Bere musika gomendatuko zenuke?</label>
+        </div>
+          <!-- textarea: idazteko eremua da -->
+          <label for="coment">Iritzia:</label> <!-- Iruzkinaren etiketa -->
+          <!-- placeholder: erabiltzaileari informazioa behar bezala sartzen laguntzeko iradokizun laburra da --> 
+          <textarea id="coment" name="coment" rows="5" placeholder="Idatzi zure iritzia..."></textarea> <!-- Testu-eremua iritzia idazteko -->
+        <!--submit: input motako eremua da, formularioa bidaltzeko botoia -->
+        <button type="submit">Bidali Inkesta</button> <!-- Bidaltzeko botoia -->
+        </form>
+      </section>
+    </main>
+
+
+    <footer><p>&copy; 2025 Web Proiektua - Héctor Lavoe</p></footer> <!-- Oinarria: egilea eta eskubideak -->
+  </body>
+</html>

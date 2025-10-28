@@ -1,0 +1,366 @@
+/* =======================
+   Estilo orokorrak (globalak)
+   ======================= */
+* {
+  box-sizing: border-box; /* Elementuen tamaina kontrolatzeko */
+  margin: 0; /* Kanpoko tartea 0 jarri */
+  padding: 0; /* Barruko tartea 0 jarri */
+}
+
+/* Gorputzaren estilo nagusiak */
+body {
+  font-family: "Poppins", Arial, sans-serif; /* Letra estilo nagusia */
+  background: #0b0b0b; /* Atzeko kolore beltza */
+  color: #f4f4f4; /* Testu kolorea argia */
+  line-height: 1.6; /* Lerroen arteko tartea */
+}
+
+/* =======================
+   Header eta nabigazioa
+   ======================= */
+header {
+  background: linear-gradient(90deg, #a30000, #ffb400); /* Kolore gradientea */
+  color: #fff; /* Testu zuriak */
+  text-align: center; /* Testua erdian */
+  padding: 20px 10px; /* Barruko tartea */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4); /* Itzala behean */
+}
+
+header h1 {
+  font-size: 1.8rem; /* Tituluaren tamaina */
+  margin-bottom: 10px; /* Beheko tartea */
+  letter-spacing: 1px; /* Letren arteko espazioa */
+  text-shadow: 1px 1px 4px #000; /* Itzal txikia testuan */
+}
+
+/* Nabigazio menua */
+nav ul {
+  display: flex; /* Elementuak lerro batean */
+  justify-content: center; /* Erdian kokatu */
+  flex-wrap: wrap; /* Pantaila txikian lerro berria */
+  list-style: none; /* Zerrenda puntuak ezabatu */
+  gap: 14px; /* Elementuen arteko tartea */
+}
+
+/* Menu estekak */
+nav a {
+  color: #fff; /* Testu zuriak */
+  text-decoration: none; /* Azpimarrarik gabe */
+  font-weight: 600; /* Testu lodia */
+  padding: 8px 14px; /* Barruko tartea */
+  border-radius: 8px; /* Ertz biribilak */
+  transition: all 0.3s ease-in-out; /* Animazio leuna */
+}
+
+/* Hover efektua */
+nav a:hover {
+  background: rgba(255,255,255,0.15); /* Saguarekin pasatzean kolore argiagoa */
+}
+
+/* Orri aktiboa */
+nav a.active {
+  background: #ffb400; /* Kolore nabarmena */
+  color: #111; /* Testu iluna kontrastea izateko */
+  box-shadow: 0 3px 8px rgba(0,0,0,0.3); /* Itzala */
+}
+
+/* =======================
+   Eduki nagusia
+   ======================= */
+main {
+  max-width: 980px; /* Zabalera maximoa */
+  margin: 30px auto; /* Erdian kokatu */
+  padding: 16px; /* Barruko tartea */
+  text-align: justify; /* Testua justifikatuta */
+}
+
+h2 {
+  color: #ffb400; /* Titulu kolorea */
+  margin: 16px 0 10px; /* Tarteak */
+  font-size: 1.3rem; /* Tamaina */
+}
+
+p {
+  margin-bottom: 14px; /* Paragrafo artean tartea */
+  font-size: 1rem; /* Letra tamaina normala */
+}
+
+/* Multimedia */
+img, video, audio {
+  display: block; /* Elementua bloke bezala */
+  margin: 14px auto; /* Erdian kokatu */
+  border-radius: 8px; /* Ertz biribilak */
+  max-width: 100%; /* Tamaina pantaila ez gainditu */
+  box-shadow: 0 3px 12px rgba(0,0,0,0.3); /* Itzala */
+}
+
+/* Artikuluak */
+article, section {
+  background: #181818; /* Atzeko kolore gris iluna */
+  padding: 18px; /* Barruko tartea */
+  border-radius: 10px; /* Ertz biribilduak */
+  margin-bottom: 20px; /* Beheko tartea */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3); /* Itzal leuna */
+}
+
+/* =======================
+   Taula: Diskografia
+   ======================= */
+#diskografia {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: linear-gradient(90deg, #a30000, #ffb400); 
+  color: #fff;
+  font-family: "Poppins", Arial, sans-serif; 
+  border-radius: 10px;
+  overflow: hidden; 
+  box-shadow: 0 3px 10px rgba(0,0,0,0.5);
+}
+
+#diskografia thead {
+  background: rgba(0,0,0,0.4); 
+}
+
+#diskografia th, 
+#diskografia td {
+  padding: 12px 14px;
+  text-align: left;
+}
+
+#diskografia th {
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid rgba(255,255,255,0.2);
+}
+
+#diskografia tbody tr {
+  background: rgba(0,0,0,0.2);
+  transition: background 0.3s ease;
+}
+
+#diskografia tbody tr:nth-child(even) {
+  background: rgba(0,0,0,0.35);
+}
+
+#diskografia tbody tr:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+#diskografia a {
+  color: #ffeb3b;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+#diskografia a:hover {
+  color: #fff;
+  text-shadow: 0 0 6px #ffb400;
+}
+.checkbox-container {
+ display: flex;
+ flex-direction: row-reverse; /* Alderantzizko ordena: testua lehenik, gero kontrol-laukia */
+ align-items: center;
+ gap: 4px;
+ margin: 15px 0;
+ justify-content: flex-end;   /* Edukiontziaren eskuinaldean dena lerrokatzen du*/
+}
+
+/* Kontrol-laukien estiloa bera*/
+.checkbox-container input[type="checkbox"] {
+ width: 20px;
+ height: 20px;
+ accent-color: #ffc107;
+ cursor: pointer;
+}
+
+
+
+/* =======================
+   Footer
+   ======================= */
+footer {
+  background: #111; /* Atzeko kolore iluna */
+  color: #bbb; /* Testu gris argia */
+  text-align: center; /* Erdian */
+  padding: 14px; /* Barruko tartea */
+  font-size: 0.9rem; /* Letra apur bat txikiagoa */
+}
+
+/* =======================
+   Inprimakiak 
+   ======================= */
+label {
+  display: block; /* Lerro berrian */
+  margin-top: 10px; /* Goiko tartea */
+  margin-bottom: 4px; /* Beheko tartea */
+  font-weight: 600; /* Letra lodia */
+  color: #ffb400; /* Kolore nabarmena */
+}
+
+input, textarea, select {
+  width: 100%; /* Zabalera osoa */
+  padding: 10px; /* Barruko tartea */
+  margin-bottom: 10px; /* Beheko tartea */
+  border: none; /* Ertzik gabe */
+  border-radius: 6px; /* Ertz biribilak */
+  background: #2a2a2a; /* Atzeko kolore iluna */
+  color: #f4f4f4; /* Testu kolorea */
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: 2px solid #ffb400; /* Fokuan dagoenean ertza nabarmendu */
+}
+
+button, .btn {
+  background: #ffb400; /* Botoiaren kolorea */
+  color: #111; /* Testu iluna kontrasterako */
+  padding: 10px 16px; /* Tartea */
+  border: none; /* Ertzik gabe */
+  border-radius: 8px; /* Ertz biribilak */
+  cursor: pointer; /* Kursor aldaketa botoian */
+  font-weight: 700; /* Testu lodia */
+  text-decoration: none; /* Azpimarrarik gabe */
+  transition: 0.3s; /* Animazio leuna */
+}
+
+button:hover, .btn:hover {
+  background: #ffc933; /* Sagua gainean kolore argiagoa */
+}
+
+/* ===================================================== */
+/* ATALA: ONDAREA (HÉCTOR LAVOE)     */
+/* ===================================================== */
+
+/* Atalaren egitura eta atzeko plano orokorra */
+.legacy-section {
+  text-align: center; /* Testua erdian kokatzen du */
+  padding: 60px 20px; /* Goiko eta beheko tartea */
+  background: linear-gradient(180deg, #1a1a1a 0%, #000 100%); /* Beltz gradiente leuna */
+  border-top: 3px solid #b71c1c; /* Goian lerro gorri iluna */
+  color: #f2f2f2; /* Testuaren kolore argia */
+}
+
+/* Titulu nagusia */
+.legacy-section h2 {
+  font-size: 2rem; /* Titulu handiagoa */
+  margin-bottom: 10px; /* Tartea behean */
+  color: #ffb400; /* Kolore urreztatua */
+  text-transform: uppercase; /* Letra guztiak maiuskulaz */
+  text-shadow: 0 2px 8px rgba(255, 180, 0, 0.4); /* Itzal leuna */
+}
+
+/* Sarrerako testu laburra */
+.legacy-section .intro-text {
+  color: #ddd; /* Testu gris argia */
+  font-size: 1.1rem;
+  margin-bottom: 40px; /* Tartea titulutik behera */
+}
+
+/* Txartelen edukiontzia (3 bloke horizontal) */
+.legacy-container {
+  display: flex; /* Lerro batean jartzen ditu */
+  flex-wrap: wrap; /* Pantaila txikian lerro berria egiten du */
+  justify-content: center; /* Erdian kokatzen du */
+  gap: 30px; /* Txartelen arteko tartea */
+}
+
+/* Txartel bakoitzaren itxura */
+.legacy-card {
+  background: rgba(34, 34, 34, 0.95); /* Atzeko gris iluna */
+  border-radius: 16px; /* Ertz biribilak */
+  width: 300px; /* Zabalera */
+  padding: 20px; /* Barruko tartea */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.6); /* Itzala */
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Mugimendu leuna hoverrean */
+}
+
+/* Sagua gainean dagoenean (efektua) */
+.legacy-card:hover {
+  transform: translateY(-8px); /* Txartela pixka bat gora mugitzen da */
+  box-shadow: 0 8px 20px rgba(255, 180, 0, 0.4); /* Itzal urreztatua */
+}
+
+/* Txartelean irudia */
+.legacy-card img {
+  width: 100%; /* Zabalera osoa */
+  height: 220px; /* Altuera finkatua */
+  object-fit: cover; /* Irudia ez distortsionatzeko */
+  border-radius: 12px; /* Ertz biribilak */
+  margin-bottom: 15px; /* Beheko tartea */
+  border: 2px solid #ffb400; /* Ertz urreztatua */
+}
+
+/* Txartelaren izenburua */
+.legacy-card h3 {
+  color: #ffb400; /* Kolore urreztatua */
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+/* Txartelaren deskribapena */
+.legacy-card p {
+  color: #ccc; /* Testu gris argia */
+  font-size: 0.95rem;
+  line-height: 1.5; /* Lerro arteko tartea */
+  margin-bottom: 15px;
+}
+
+/* Esteka edo botoiaren estiloa */
+.legacy-card a {
+  display: inline-block;
+  text-decoration: none; /* Azpimarrarik gabe */
+  background: linear-gradient(90deg, #ffb400, #b71c1c); /* Urrea -> Gorria gradientea */
+  color: #111; /* Testu iluna */
+  font-weight: bold; /* Lodia */
+  padding: 8px 16px; /* Barruko tartea */
+  border-radius: 8px; /* Ertz biribilak */
+  transition: all 0.3s ease; /* Trantsizio leuna */
+}
+
+/* Esteka gainean (hover efektua) */
+.legacy-card a:hover {
+  background: linear-gradient(90deg, #b71c1c, #ffb400); /* Gradiente norabide aldaketa */
+  transform: scale(1.05); /* Txikia handitu */
+}
+
+/* Pantaila txikietarako moldaketa */
+@media (max-width: 768px) {
+  .legacy-container {
+    flex-direction: column; /* Blokeak bata bestearen azpian */
+    align-items: center; /* Erdian */
+  }
+
+  .legacy-card {
+    width: 90%; /* Pantaila txikian zabalago */
+  }
+}
+
+/* =======================
+   Responsive estiloak
+   ======================= */
+@media(max-width: 400px) {
+  header h1 {
+    font-size: 1.3rem; /* Pantaila txikian titulu txikiagoa */
+  }
+
+  nav a {
+    font-size: 0.9rem; /* Menu letra txikiagoa */
+    padding: 6px 10px; /* Tarte txikiagoa */
+  }
+
+  main {
+    padding: 10px; /* Edukiaren tarte txikiagoa */
+  }
+}
+
+/* Gailua argia bada koloreak egokitu */
+@media(prefers-color-scheme: light) {
+  body { background: #fff; color: #111; } /* Atzeko kolore argia */
+  header { background: linear-gradient(90deg, #d30000, #ffce00); } /* Header kolore argiagoa */
+  nav a.active { color: #000; } /* Testu beltza nabarmenago */
+}
+
+
